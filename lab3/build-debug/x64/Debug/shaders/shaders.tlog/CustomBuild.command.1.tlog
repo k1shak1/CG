@@ -1,0 +1,38 @@
+^C:\KG\LAB3\BUILD-DEBUG\CMAKEFILES\35BCE339DA7CAEE93EF9643030FEF589\SPHERE.FRAG.SPV.RULE
+setlocal
+glslc C:/KG/lab3/shaders/sphere.frag -o C:/KG/lab3/shaders/sphere.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\KG\LAB3\BUILD-DEBUG\CMAKEFILES\35BCE339DA7CAEE93EF9643030FEF589\SPHERE.VERT.SPV.RULE
+setlocal
+glslc C:/KG/lab3/shaders/sphere.vert -o C:/KG/lab3/shaders/sphere.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\KG\LAB3\BUILD-DEBUG\CMAKEFILES\92B08D16909128D824E12C4EAEBA55FC\SHADERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\KG\LAB3\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/KG/lab3 -BC:/KG/lab3/build-debug --check-stamp-file C:/KG/lab3/build-debug/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

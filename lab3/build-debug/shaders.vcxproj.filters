@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\KG\lab3\build-debug\CMakeFiles\35bce339da7caee93ef9643030fef589\sphere.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\CMakeFiles\35bce339da7caee93ef9643030fef589\sphere.vert.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\CMakeFiles\92b08d16909128d824e12c4eaeba55fc\shaders.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\KG\lab3\build-debug\CMakeFiles\shaders" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3372B71E-D12B-356B-927F-2D38063D616C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

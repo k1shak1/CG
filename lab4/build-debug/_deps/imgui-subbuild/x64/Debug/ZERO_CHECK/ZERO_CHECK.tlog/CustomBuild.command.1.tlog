@@ -1,0 +1,10 @@
+^C:\KG\LAB4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\D1937FAE236B18CEA70FD33E22B168BA\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/KG/lab4/build-debug/_deps/imgui-subbuild -BC:/KG/lab4/build-debug/_deps/imgui-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/KG/lab4/build-debug/_deps/imgui-subbuild/imgui-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

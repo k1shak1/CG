@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/1c89552eeaacb634699fa86a5cd19fe4/glfw-populate.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/cf4bd7419fd6b8dc8ba778a637c5d808/glfw-populate-complete.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-build.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-configure.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-download.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-install.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-patch.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-test.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glfw-populate"
+		],
+		"name" : "glfw-populate"
+	}
+}

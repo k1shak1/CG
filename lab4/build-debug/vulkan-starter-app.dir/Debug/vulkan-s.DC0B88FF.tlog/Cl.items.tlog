@@ -1,0 +1,10 @@
+C:\KG\lab4\source\main.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\main.obj
+C:\KG\lab4\source\graphics_internal.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\graphics_internal.obj
+C:\KG\lab4\source\application.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\application.obj
+C:\KG\lab4\build-debug\_deps\imgui-src\backends\imgui_impl_glfw.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\imgui_impl_glfw.obj
+C:\KG\lab4\build-debug\_deps\imgui-src\backends\imgui_impl_vulkan.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\imgui_impl_vulkan.obj
+C:\KG\lab4\build-debug\_deps\imgui-src\imgui.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\imgui.obj
+C:\KG\lab4\build-debug\_deps\imgui-src\imgui_draw.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\imgui_draw.obj
+C:\KG\lab4\build-debug\_deps\imgui-src\imgui_tables.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\imgui_tables.obj
+C:\KG\lab4\build-debug\_deps\imgui-src\imgui_widgets.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\imgui_widgets.obj
+C:\KG\lab4\build-debug\_deps\imgui-src\imgui_demo.cpp;C:\KG\lab4\build-debug\vulkan-starter-app.dir\Debug\imgui_demo.obj

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/vulkanmemoryallocator-populate"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/05a86c0d95c5884284530a64c11be456/vulkanmemoryallocator-populate.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/dbf15f23c3d22b802e4ac5b629d790d5/vulkanmemoryallocator-populate-complete.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-build.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-configure.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-download.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-install.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-patch.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-test.rule"
+		},
+		{
+			"file" : "C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vulkanmemoryallocator-populate"
+		],
+		"name" : "vulkanmemoryallocator-populate"
+	}
+}

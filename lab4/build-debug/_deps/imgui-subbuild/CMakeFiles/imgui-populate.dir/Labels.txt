@@ -1,0 +1,14 @@
+# Target labels
+ imgui-populate
+# Source files and their labels
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/d1937fae236b18cea70fd33e22b168ba/imgui-populate.rule
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/281923a4d50a2b4616f970cf06459c85/imgui-populate-complete.rule
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/4f11b40d458cfe3e1cbf1cece80c0484/imgui-populate-build.rule
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/4f11b40d458cfe3e1cbf1cece80c0484/imgui-populate-configure.rule
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/4f11b40d458cfe3e1cbf1cece80c0484/imgui-populate-download.rule
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/4f11b40d458cfe3e1cbf1cece80c0484/imgui-populate-install.rule
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/4f11b40d458cfe3e1cbf1cece80c0484/imgui-populate-mkdir.rule
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/4f11b40d458cfe3e1cbf1cece80c0484/imgui-populate-patch.rule
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/4f11b40d458cfe3e1cbf1cece80c0484/imgui-populate-test.rule
+C:/KG/lab4/build-debug/_deps/imgui-subbuild/CMakeFiles/4f11b40d458cfe3e1cbf1cece80c0484/imgui-populate-update.rule

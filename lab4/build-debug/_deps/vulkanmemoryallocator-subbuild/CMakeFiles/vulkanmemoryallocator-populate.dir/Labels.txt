@@ -1,0 +1,14 @@
+# Target labels
+ vulkanmemoryallocator-populate
+# Source files and their labels
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/vulkanmemoryallocator-populate
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/05a86c0d95c5884284530a64c11be456/vulkanmemoryallocator-populate.rule
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/dbf15f23c3d22b802e4ac5b629d790d5/vulkanmemoryallocator-populate-complete.rule
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-build.rule
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-configure.rule
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-download.rule
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-install.rule
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-mkdir.rule
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-patch.rule
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-test.rule
+C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/802e7f8d723243bd3e2fac03067f0cc5/vulkanmemoryallocator-populate-update.rule

@@ -1,0 +1,16 @@
+C:/KG/lab3/build-debug/CMakeFiles/vulkan-starter-app.dir
+C:/KG/lab3/build-debug/CMakeFiles/shaders.dir
+C:/KG/lab3/build-debug/CMakeFiles/INSTALL.dir
+C:/KG/lab3/build-debug/CMakeFiles/ALL_BUILD.dir
+C:/KG/lab3/build-debug/CMakeFiles/ZERO_CHECK.dir
+C:/KG/lab3/build-debug/_deps/glfw-build/CMakeFiles/uninstall.dir
+C:/KG/lab3/build-debug/_deps/glfw-build/CMakeFiles/INSTALL.dir
+C:/KG/lab3/build-debug/_deps/glfw-build/CMakeFiles/ALL_BUILD.dir
+C:/KG/lab3/build-debug/_deps/glfw-build/src/CMakeFiles/glfw.dir
+C:/KG/lab3/build-debug/_deps/glfw-build/src/CMakeFiles/update_mappings.dir
+C:/KG/lab3/build-debug/_deps/glfw-build/src/CMakeFiles/INSTALL.dir
+C:/KG/lab3/build-debug/_deps/vk-bootstrap-build/CMakeFiles/vk-bootstrap.dir
+C:/KG/lab3/build-debug/_deps/vk-bootstrap-build/CMakeFiles/INSTALL.dir
+C:/KG/lab3/build-debug/_deps/vk-bootstrap-build/CMakeFiles/ALL_BUILD.dir
+C:/KG/lab3/build-debug/_deps/vulkanmemoryallocator-build/CMakeFiles/INSTALL.dir
+C:/KG/lab3/build-debug/_deps/vulkanmemoryallocator-build/CMakeFiles/ALL_BUILD.dir

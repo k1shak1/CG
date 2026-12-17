@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/1c89552eeaacb634699fa86a5cd19fe4/glfw-populate.rule
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/cf4bd7419fd6b8dc8ba778a637c5d808/glfw-populate-complete.rule
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-build.rule
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-configure.rule
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-download.rule
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-install.rule
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-mkdir.rule
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-patch.rule
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-test.rule
+C:/KG/lab4/build-debug/_deps/glfw-subbuild/CMakeFiles/2d35da475136b1534093d713587c5bc3/glfw-populate-update.rule

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/6df4de8290f1e718cf439489c0526e3e/vk-bootstrap-populate.rule"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/f73a1ac1393b2b811d8842b2cc4a84d7/vk-bootstrap-populate-complete.rule"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/b966eeea405417d7fb4c15fea21f5e7e/vk-bootstrap-populate-build.rule"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/b966eeea405417d7fb4c15fea21f5e7e/vk-bootstrap-populate-configure.rule"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/b966eeea405417d7fb4c15fea21f5e7e/vk-bootstrap-populate-download.rule"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/b966eeea405417d7fb4c15fea21f5e7e/vk-bootstrap-populate-install.rule"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/b966eeea405417d7fb4c15fea21f5e7e/vk-bootstrap-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/b966eeea405417d7fb4c15fea21f5e7e/vk-bootstrap-populate-patch.rule"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/b966eeea405417d7fb4c15fea21f5e7e/vk-bootstrap-populate-test.rule"
+		},
+		{
+			"file" : "C:/KG/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/b966eeea405417d7fb4c15fea21f5e7e/vk-bootstrap-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vk-bootstrap-populate"
+		],
+		"name" : "vk-bootstrap-populate"
+	}
+}

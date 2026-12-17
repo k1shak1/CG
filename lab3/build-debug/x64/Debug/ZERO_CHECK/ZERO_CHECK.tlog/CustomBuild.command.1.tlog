@@ -1,0 +1,10 @@
+^C:\KG\LAB3\BUILD-DEBUG\CMAKEFILES\92B08D16909128D824E12C4EAEBA55FC\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/KG/lab3 -BC:/KG/lab3/build-debug --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/KG/lab3/build-debug/vulkan-starter-app.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

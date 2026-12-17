@@ -1,0 +1,10 @@
+^C:\KG\LAB4\BUILD-DEBUG\_DEPS\VULKANMEMORYALLOCATOR-SUBBUILD\CMAKEFILES\05A86C0D95C5884284530A64C11BE456\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild -BC:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/KG/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

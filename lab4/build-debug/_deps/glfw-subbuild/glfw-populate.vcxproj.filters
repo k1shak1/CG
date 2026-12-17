@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\2d35da475136b1534093d713587c5bc3\glfw-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\2d35da475136b1534093d713587c5bc3\glfw-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\2d35da475136b1534093d713587c5bc3\glfw-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\2d35da475136b1534093d713587c5bc3\glfw-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\2d35da475136b1534093d713587c5bc3\glfw-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\2d35da475136b1534093d713587c5bc3\glfw-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\2d35da475136b1534093d713587c5bc3\glfw-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\2d35da475136b1534093d713587c5bc3\glfw-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\cf4bd7419fd6b8dc8ba778a637c5d808\glfw-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\1c89552eeaacb634699fa86a5cd19fe4\glfw-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\KG\lab4\build-debug\_deps\glfw-subbuild\CMakeFiles\glfw-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7232A091-6F35-3F52-9EB4-11C33CAD3296}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

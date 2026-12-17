@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\e5d3789b6b2629e17f3b91901705089b\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BBEBE811-81DB-323B-91BF-9C3080A5F702}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

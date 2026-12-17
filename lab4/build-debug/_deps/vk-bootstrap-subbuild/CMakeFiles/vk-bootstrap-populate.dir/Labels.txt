@@ -1,0 +1,14 @@
+# Target labels
+ vk-bootstrap-populate
+# Source files and their labels
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/6657276da692d88b3e2f011996ad6cce/vk-bootstrap-populate.rule
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/47da98bd982279ded4adebdc60891b9f/vk-bootstrap-populate-complete.rule
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/f2d613401c03938b9acbfe2e65957904/vk-bootstrap-populate-build.rule
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/f2d613401c03938b9acbfe2e65957904/vk-bootstrap-populate-configure.rule
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/f2d613401c03938b9acbfe2e65957904/vk-bootstrap-populate-download.rule
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/f2d613401c03938b9acbfe2e65957904/vk-bootstrap-populate-install.rule
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/f2d613401c03938b9acbfe2e65957904/vk-bootstrap-populate-mkdir.rule
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/f2d613401c03938b9acbfe2e65957904/vk-bootstrap-populate-patch.rule
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/f2d613401c03938b9acbfe2e65957904/vk-bootstrap-populate-test.rule
+C:/KG/lab4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/f2d613401c03938b9acbfe2e65957904/vk-bootstrap-populate-update.rule

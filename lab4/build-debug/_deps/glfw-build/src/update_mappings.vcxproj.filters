@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\KG\lab4\build-debug\CMakeFiles\3134115498fd7d9ef512f4606bad9f02\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab4\build-debug\_deps\glfw-src\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\KG\lab4\build-debug\_deps\glfw-src\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\KG\lab4\build-debug\_deps\glfw-src\CMake\GenerateMappings.cmake" />
+    <None Include="C:\KG\lab4\build-debug\_deps\glfw-build\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{48310990-4989-36C2-B941-0B34ED5D08D8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{8BC16F40-D428-374D-AB90-8B7B04FD94E3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

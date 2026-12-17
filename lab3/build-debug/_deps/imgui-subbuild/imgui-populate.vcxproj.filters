@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\81f2326094b107932143d19ba5272cf9\imgui-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\81f2326094b107932143d19ba5272cf9\imgui-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\81f2326094b107932143d19ba5272cf9\imgui-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\81f2326094b107932143d19ba5272cf9\imgui-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\81f2326094b107932143d19ba5272cf9\imgui-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\81f2326094b107932143d19ba5272cf9\imgui-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\81f2326094b107932143d19ba5272cf9\imgui-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\81f2326094b107932143d19ba5272cf9\imgui-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\21109eeb511d5c485bed1fbdd373a382\imgui-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\155358a86881d7d614b7d91a48979e03\imgui-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\KG\lab3\build-debug\_deps\imgui-subbuild\CMakeFiles\imgui-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{049EF87E-2B25-3ED1-87F5-BA652F9CA6AD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
